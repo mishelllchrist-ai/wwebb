@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistem Wajik</title>
+<link rel="stylesheet" href="usecase.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2>🍡 Wajik System</h2>
+        <p class="subtitle">E-Commerce Tradisional</p>
+
+        <ul class="menu">
+            <li data-target="deskripsi" class="active">01 Deskripsi Sistem</li>
+            <li data-target="aktor">02 Identifikasi Aktor</li>
+            <li data-target="usecase">03 Use Case Detail</li>
+            <li data-target="relasi">04 Hubungan Relasi</li>
+            <li data-target="diagram">05 Diagram Visual</li>
+            <li data-target="activity">06 Activity Diagram</li>
+            <li data-target="class">07 Class Diagram</li>
+            <li data-target="sequence">08 Sequence Diagram</li>
+        </ul>
+    </aside>
+
+    <!-- CONTENT -->
+    <main class="content">
+
+        <!-- DESKRIPSI -->
+        <section id="deskripsi" class="box active">
+            <h1>Sistem Informasi Wajik</h1>
+            <p>
+                Sistem ini adalah platform digital yang memudahkan pengguna dalam membeli wajik secara online,
+                mulai dari melihat produk,melakukan pemesanan,hingga menyelesaikan transaksi dengan cepat dan praktis.
+            </p>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>🎯 Tujuan</h3>
+                    <p>Meningkatkan penjualan dan memperluas pasar.</p>
+                </div>
+
+                <div class="card">
+                    <h3>⚙️ Fungsi Utama</h3>
+                    <p>Menampilkan produk dan mengelola transaksi.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- AKTOR -->
+        <section id="aktor" class="box">
+            <h1>Identifikasi Aktor</h1>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>👤 Pelanggan</h3>
+                    <ul>
+                        <li>Melihat produk</li>
+                        <li>Membeli wajik</li>
+                        <li>Melakukan pembayaran</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>🛠️ Admin</h3>
+                    <ul>
+                        <li>Mengelola produk</li>
+                        <li>Mengelola pesanan</li>
+                        <li>Memantau transaksi</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- USE CASE -->
+      <section id="usecase" class="box">
+    <h1>Use Case Detail</h1>
+
+    <div class="grid">
+
+        <!-- USER -->
+        <div class="card">
+            <h3>👤 User / Pelanggan</h3>
+            <ul>
+                <li>Registrasi akun</li>
+                <li>Login ke sistem</li>
+                <li>Melihat produk wajik</li>
+                <li>Mencari produk</li>
+                <li>Menambahkan ke keranjang</li>
+                <li>Melakukan checkout</li>
+                <li>Melakukan pembayaran</li>
+                <li>Melihat status pesanan</li>
+            </ul>
+        </div>
+
+        <!-- ADMIN -->
+        <div class="card">
+            <h3>🛠️ Admin</h3>
+            <ul>
+                <li>Login ke sistem</li>
+                <li>Menambah produk</li>
+                <li>Mengedit produk</li>
+                <li>Menghapus produk</li>
+                <li>Mengelola pesanan</li>
+                <li>Memverifikasi pembayaran</li>
+                <li>Melihat laporan penjualan</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+        <!-- RELASI -->
+        <section id="relasi" class="box">
+            <h1>Hubungan Relasi</h1>
+            <div class="card">
+                Pelanggan berinteraksi dengan sistem untuk melakukan berbagai aktivitas seperti 
+                melihat katalog produk, memilih varian wajik, menambahkan ke keranjang, hingga melakukan pemesanan dan pembayaran. 
+                Sistem kemudian memproses data pesanan dan meneruskannya kepada admin.
+                Admin bertanggung jawab dalam mengelola seluruh operasional sistem, termasuk memperbarui data produk, memverifikasi pesanan, mengelola transaksi, serta memantau status pengiriman. 
+                Selain itu, sistem juga menjembatani komunikasi antara pelanggan dan admin untuk memastikan proses jual beli berjalan lancar, terstruktur, dan efisien.
+            </div>
+        </section>
+
+        <!-- DIAGRAM -->
+        <section id="diagram" class="box">
+            <h1>Diagram Use Case</h1>
+
+            <div class="card">
+                <p></p>
+
+                <div class="diagram-container">
+                    <img src="Diagram Tanpa Judul.drawio.png">
+                </div>
+            </div>
+        </section>
+
+        <section id="activity" class="box">
+    <h1>Activity Diagram</h1>
+
+    <div class="card">
+        <p>Diagram aktivitas sistem wajik:</p>
+
+        <div class="diagram-container">
+            <img src="ACTIVITY.png" alt="ativity Diagram">
+        </div>
+    </div>
+</section>
+
+<section id="class" class="box">
+    <h1>Class Diagram</h1>
+
+    <div class="card">
+        <p>Struktur class dalam sistem wajik:</p>
+
+        <div class="diagram-container">
+            <img src="class.png" alt="Class Diagram">
+        </div>
+    </div>
+</section>
+
+<section id="sequence" class="box">
+    <h1>Sequence Diagram</h1>
+
+    <div class="card">
+        <p>Alur interaksi sistem:</p>
+
+        <div class="diagram-container">
+            <img src="SEQ.png" alt="Sequence Diagram">
+        </div>
+    </div>
+</section>
+
+<section id="website" class="content-section">
+  <h2>🌐 Website Project</h2>
+
+  <div class="card website-card">
+    <h3>🔗 Link Website Kue Wajik</h3>
+    <p>Ini adalah website hasil deploy dari project sistem kue wajik.</p>
+
+    <div class="link-box">
+      <input type="text" value="https://mishelllchrist-ai.github.io/wweb/"id="webLink" readonly>
+      <button onclick="copyLink()">Copy</button>
+    </div>
+
+    <a href="https://mishelllchrist-ai.github.io/wweb/" target="_blank" class="btn-open">
+      🚀 Buka Website
+    </a>
+  </div>
+</section>
+
+    </main>
+
+</div>
+
+<script src="style.js"></script>
+
+</body>
+</html>
